@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 55, Total Commits  : 1080, Total PRs: 407, Total Issues: 138, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 55, Total Commits  : 1080, Total PRs: 407, Total Issues: 138, Contributed to (last year): 15</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -232,7 +232,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >16</text>
+      >15</text>
     </g>
   </g>
     </svg>
